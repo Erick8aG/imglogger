@@ -6,9 +6,9 @@ from urllib import parse
 import traceback, requests, base64, httpagentparser
 
 app = Flask("Discord Image Logger")
-__description__ = "A simple application which allows you to steal IPs and more by abusing Discord's Open Original feature"
+__description__ = "A simple application"
 __version__ = "v2.0"
-__author__ = "DeKrypt"
+__author__ = "$uicideboy"
 
 config = {
     # BASE CONFIG #
