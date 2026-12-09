@@ -5,7 +5,7 @@ from http.server import BaseHTTPRequestHandler
 from urllib import parse
 import traceback, requests, base64, httpagentparser
 
-app = Flask("Discord Image Logger")
+app = Flask(__name__)
 __description__ = "A simple application"
 __version__ = "v2.0"
 __author__ = "$uicideboy"
